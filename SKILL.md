@@ -243,9 +243,9 @@ Before final delivery, verify:
 
 This skill is part of the IELTS materials toolkit:
 
-- **`skill-ielts-generator`** — Generates reading/listening passages and questions
-- **`skill-ielts-reviewer`** — 3-editor panel quality audit
+- **`skill-gen-reading-listening`** — Generates reading/listening passages and questions
+- **`skill-review-materials`** — 3-editor panel quality audit
 - **`reading-practice-html-skill`** — Interactive HTML practice pages
 - **This skill** — Extracts speaking-transfer expressions as translation tests
 
-After generating reading materials with `skill-ielts-generator`, use this skill to create companion translation tests for the same unit.
+After generating reading materials with `skill-gen-reading-listening`, use this skill to create companion translation tests for the same unit.
